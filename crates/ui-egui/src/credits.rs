@@ -92,11 +92,8 @@ fn about_text(identity: crate::os_window::LaunchIdentity, commit: Option<&str>) 
             (
                 tl!("WordCraft").to_string(),
                 // IA fork: a modified version says it is based on the original, never that it is one.
-                format!(
-                    "{}\n{}",
-                    tl!("A free, open-source word processor written from scratch in Rust."),
-                    "Versión modificada con asistente de IA, basada en WordCraft del equipo de ArtCraft.\nNo es un producto oficial de ArtCraft."
-                ),
+                tl!("A free, open-source word processor written from scratch in Rust.\nVersión modificada con asistente de IA, basada en WordCraft del equipo de ArtCraft. No es un producto oficial de ArtCraft.")
+                    .to_string(),
                 version.to_string(),
             )
         }
@@ -119,7 +116,7 @@ fn about_info_for(identity: crate::os_window::LaunchIdentity, commit: Option<&st
     AboutInfo::new(name, blurb, version)
         .links([
             AboutLink::new(
-                "Esta versión: github.com/crnunezzzz/wordcraft-asistente".to_string(),
+                tl!("Esta versión: github.com/crnunezzzz/wordcraft-asistente").to_string(),
                 "https://github.com/crnunezzzz/wordcraft-asistente",
             ),
             AboutLink::new(tl!("Source code: github.com/storytold/wordcraft").to_string(), "https://github.com/storytold/wordcraft"),
