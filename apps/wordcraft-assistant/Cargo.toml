@@ -14,7 +14,8 @@ serde = { workspace = true }
 serde_json = { workspace = true }
 egui = { workspace = true }
 zeroize = { version = "1", features = ["derive"] }
-image = { workspace = true }
+# The original builds image without default features since 0.21: the formats attachments use.
+image = { workspace = true, features = ["png", "jpeg", "gif", "webp"] }
 # Our own versions of quick-xml and zip: the original moved to craft-xml in 0.19 and dropped
 # both from its workspace dependencies.
 quick-xml = "0.41"
