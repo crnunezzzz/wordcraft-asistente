@@ -2,7 +2,10 @@
 plan/
 /target
 /dist
-/corpus
+/corpus/*
+!/corpus/docx/
+/corpus/docx/*
+!/corpus/docx/README.md
 /log
 .DS_Store
 /.claude/
@@ -15,3 +18,7 @@ plan/
 **/android/app/build/
 **/android/app/src/main/jniLibs/
 **/android/local.properties
+/.nightly-tools
+/.nightly-input
+/craft-i18n
+__pycache__/
