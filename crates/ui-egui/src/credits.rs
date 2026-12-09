@@ -118,7 +118,10 @@ fn about_info_for(identity: crate::os_window::LaunchIdentity, commit: Option<&st
     }
     AboutInfo::new(name, blurb, version)
         .links([
-            AboutLink::new("Esta versión: github.com/crnunezzzz/wordcraft-asistente".to_string(), "https://github.com/crnunezzzz/wordcraft-asistente"),
+            AboutLink::new(
+                "Esta versión: github.com/crnunezzzz/wordcraft-asistente".to_string(),
+                "https://github.com/crnunezzzz/wordcraft-asistente",
+            ),
             AboutLink::new(tl!("Source code: github.com/storytold/wordcraft").to_string(), "https://github.com/storytold/wordcraft"),
         ])
         .built_with(tl!("MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.").to_string())
