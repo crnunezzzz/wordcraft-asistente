@@ -21,6 +21,14 @@ pub fn check_for_updates(app: &mut crate::WordApp) -> bool {
     }
 }
 
+/// File › Check for Updates: the host's own check when there is one (the IA build looks for its
+/// own releases), else the official one. One call from the command table keeps its seam small.
+pub fn check_for_updates_or_official(app: &mut crate::WordApp) {
+    if !check_for_updates(app) {
+        crate::updates_ui::check(app);
+    }
+}
+
 /// The ribbon tab that opens the host's assistant.
 pub const TAB: &str = "Asistente";
 

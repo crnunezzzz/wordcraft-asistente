@@ -851,9 +851,7 @@ impl WordApp {
         let s = |k: &str| p.get(k).and_then(Value::as_str);
         Some(Ok(match id {
             "ui.checkForUpdates" | "help.checkForUpdates" => {
-                if !crate::host_toolbar::check_for_updates(self) {
-                    crate::updates_ui::check(self);
-                }
+                crate::host_toolbar::check_for_updates_or_official(self);
                 Value::Null
             }
             // The ribbon's Text Highlight Color button (#6461): with text selected it highlights
